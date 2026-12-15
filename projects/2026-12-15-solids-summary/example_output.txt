@@ -1,0 +1,30 @@
+fictional sample — not medical advice
+meals: 12
+foods: 11
+
+first tastes
+- 2026-11-01 rice porridge
+- 2026-11-02 banana
+- 2026-11-03 egg
+- 2026-11-06 yogurt
+- 2026-11-08 peanut butter
+- 2026-11-09 sweet potato
+- 2026-11-10 tofu
+- 2026-11-12 broccoli
+- 2026-11-14 salmon
+- 2026-11-15 apple
+- 2026-11-16 wheat bread
+
+logged reactions (not a diagnosis)
+- 2026-11-03 egg: refused
+- 2026-11-08 peanut butter: rash
+- 2026-11-12 broccoli: gag
+
+allergen names seen
+- milk: 2026-11-06
+- egg: 2026-11-03, 2026-11-05
+- peanut: 2026-11-08
+- wheat: 2026-11-16
+- soy: 2026-11-10
+- fish: 2026-11-14
+- sesame: not in this log

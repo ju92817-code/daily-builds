@@ -1,0 +1,14 @@
+total: 237400 KRW
+rows: 10
+by category
+- activity: 15000
+- baby: 9000
+- cafe: 7000
+- food: 54000
+- stay: 88000
+- transit: 64400
+by day
+- 2026-12-01: 119400
+- 2026-12-02: 51200
+- 2026-12-03: 66800
+largest: 2026-12-01 stay 88000 (guesthouse one night)

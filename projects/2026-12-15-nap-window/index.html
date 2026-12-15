@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>낮잠 창 · Nap window</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-15</p>
+    <h1>낮잠 창</h1>
+    <p class="note">의학적 조언이 아닙니다. 12개월 무렵에 흔히 말하는 3–4시간을 기본 210분으로만 넣었습니다. 아이마다 다르니 창 길이를 바꾸세요. <span lang="en">Not medical advice. 210 minutes is only a starting guess.</span></p>
+    <p class="phase" id="phase">하루를 시작해 주세요</p>
+    <p class="clock" id="clock">00:00:00</p>
+    <label class="window">깨어 있는 창 (분) · Wake window minutes
+      <input id="window-min" type="number" min="60" max="360" step="5" value="210">
+    </label>
+    <div class="actions">
+      <button type="button" id="btn-wake">기상 · Wake</button>
+      <button type="button" id="btn-nap">낮잠 시작 · Nap start</button>
+      <button type="button" id="btn-end">낮잠 끝 · Nap end</button>
+    </div>
+    <div class="row">
+      <button type="button" class="ghost" id="btn-undo">마지막 취소 · Undo</button>
+      <button type="button" class="ghost" id="btn-clear">하루 지우기 · Clear day</button>
+      <button type="button" class="ghost" id="btn-export">JSON 저장</button>
+    </div>
+    <h2>기록</h2>
+    <ul id="log"></ul>
+    <p class="hint" id="nap-summary"></p>
+  </main>
+  <script src="rhythm.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

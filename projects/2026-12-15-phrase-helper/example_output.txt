@@ -1,0 +1,7 @@
+order-coffee: 카페에서 주문 / Order at a cafe
+KO 아메리카노 한 잔 주세요.
+EN One americano, please.
+KO 뜨거운 걸로 주세요.
+EN Hot, please.
+KO 자리 있나요?
+EN Is there a seat?

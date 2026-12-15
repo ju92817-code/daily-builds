@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>여행 지출 합계 · Trip spend</title>
+  <style>
+    body { margin: 0; background: #f4f6f8; color: #1d2430; font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif; }
+    main { width: min(640px, calc(100% - 1.4rem)); margin: 1.4rem auto 2rem; }
+    .total { font-size: 2.4rem; margin: 0.2rem 0; font-variant-numeric: tabular-nums; }
+    pre { background: white; border-radius: 0.8rem; padding: 1rem; overflow: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>daily-builds · 2026-12-15</p>
+    <h1>여행 지출 합계</h1>
+    <p class="total">237,400 KRW</p>
+    <p>가짜 부산 주말 CSV 10줄의 합입니다. 브라우저는 합계를 다시 계산하지 않습니다. 폴더에서 <code>python3 rollup.py sample_expenses.csv</code> 를 실행하세요.</p>
+    <pre>total: 237400 KRW
+rows: 10
+by category
+- activity: 15000
+- baby: 9000
+- cafe: 7000
+- food: 54000
+- stay: 88000
+- transit: 64400
+by day
+- 2026-12-01: 119400
+- 2026-12-02: 51200
+- 2026-12-03: 66800
+largest: 2026-12-01 stay 88000 (guesthouse one night)</pre>
+  </main>
+</body>
+</html>

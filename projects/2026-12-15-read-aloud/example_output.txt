@@ -1,0 +1,9 @@
+mock: ball
+Ball.
+Ball, ball.
+A round ball.
+The ball can bounce.
+Red ball.
+I see the ball.
+Ball again.
+Bye, ball.

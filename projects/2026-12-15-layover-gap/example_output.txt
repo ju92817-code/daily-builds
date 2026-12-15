@@ -1,0 +1,11 @@
+trip: sample family trip
+threshold: 75 min
+legs
+- ICN -> FUK 2026-04-02T09:10+09:00
+- FUK -> KIX 2026-04-02T11:20+09:00
+- KIX -> HND 2026-04-03T08:00+09:00
+- HND -> ICN 2026-04-03T10:05+09:00
+connections
+- FUK: 40 min (short)
+- KIX: 1185 min (overnight)
+- HND: 50 min (short)
