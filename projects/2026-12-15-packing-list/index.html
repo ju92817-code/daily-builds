@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>짐 목록 · Packing list</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-15</p>
+    <h1>짐 목록</h1>
+    <p class="note">며칠인지, 날씨, 아이·테니스·바다·걷기를 고르면 짧은 목록이 나옵니다. 수량은 출발점입니다. <span lang="en">A starter checklist. Change the counts.</span></p>
+    <form id="filters">
+      <label>며칠 · Nights<input id="nights" type="number" min="1" max="21" value="4"></label>
+      <fieldset>
+        <legend>날씨 · Climate</legend>
+        <label><input type="radio" name="climate" value="cold"> 추움 cold</label>
+        <label><input type="radio" name="climate" value="mild" checked> 온화 mild</label>
+        <label><input type="radio" name="climate" value="hot"> 더움 hot</label>
+        <label><input type="radio" name="climate" value="mixed"> 섞임 mixed</label>
+      </fieldset>
+      <fieldset>
+        <legend>포함 · Include</legend>
+        <label><input type="checkbox" id="flag-baby"> 아이 baby</label>
+        <label><input type="checkbox" id="flag-tennis"> 테니스 tennis</label>
+        <label><input type="checkbox" id="flag-beach"> 바다 beach</label>
+        <label><input type="checkbox" id="flag-hiking"> 걷기 hiking</label>
+      </fieldset>
+    </form>
+    <p class="progress" id="progress"></p>
+    <div id="list"></div>
+    <form id="custom-form" class="custom">
+      <label>직접 추가 · Custom item<input id="custom-name" maxlength="40" placeholder="예: 우산"></label>
+      <button type="submit">추가 · Add</button>
+    </form>
+  </main>
+  <script src="rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

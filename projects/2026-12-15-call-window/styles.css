@@ -1,0 +1,44 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #12141c;
+  color: #f4f1ea;
+  font-family: "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+main { width: min(720px, calc(100% - 1.4rem)); margin: 1.2rem auto 2.4rem; }
+.eyebrow { color: #f0b429; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; }
+h1 { margin: 0.2rem 0 0.4rem; }
+.note, .hint { color: #c9c3b6; }
+.picks, .hours, .clocks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+label { display: flex; flex-direction: column; gap: 0.3rem; color: #c9c3b6; font-size: 0.9rem; }
+select, input {
+  min-height: 2.8rem;
+  border-radius: 0.7rem;
+  border: 1px solid #3a3f52;
+  background: #0e1016;
+  color: #f4f1ea;
+  padding: 0.3rem 0.55rem;
+  font: inherit;
+}
+.clocks { margin: 1rem 0; }
+.clocks p { margin: 0; background: #1b1f2c; border-radius: 0.9rem; padding: 0.8rem; }
+.clocks strong { display: block; font-size: clamp(1.8rem, 8vw, 2.6rem); font-variant-numeric: tabular-nums; }
+.clocks p:first-child strong { color: #f0b429; }
+.clocks p:last-child strong { color: #7fd1c7; }
+.hours { margin-top: 0.4rem; }
+.bar { display: grid; grid-template-columns: repeat(24, 1fr); gap: 2px; margin: 1rem 0 0.4rem; }
+.bar i {
+  display: block;
+  height: 1.6rem;
+  background: #2a2e3d;
+  border-radius: 2px;
+}
+.bar i.on { background: #f0b429; }
+.error { color: #ffb4a8; min-height: 1.2rem; font-weight: 700; }
+ul { padding-left: 1.1rem; }
+li { margin: 0.35rem 0; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f0b429; outline-offset: 2px; }
+@media (max-width: 560px) {
+  .picks, .hours { grid-template-columns: 1fr; }
+}

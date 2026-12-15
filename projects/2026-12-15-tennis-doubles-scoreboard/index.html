@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>복식 점수판 · Doubles scoreboard</title>
+  <meta name="description" content="복식 테니스 점수판과 4–8명 파트너 로테이션. Doubles tennis scoreboard and partner rotation.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <p class="eyebrow">daily-builds · 2026-12-15</p>
+    <h1>복식 점수판</h1>
+    <p class="lede">한 경기 점수, 그리고 4–8명이 파트너를 돌아가며 붙는 일정. <span lang="en">One-match scoring and a partner rotation.</span></p>
+  </header>
+
+  <nav class="tabs" aria-label="화면">
+    <button type="button" id="tab-score" aria-selected="true">점수판 · Score</button>
+    <button type="button" id="tab-rotation" aria-selected="false">로테이션 · Rotation</button>
+  </nav>
+
+  <section id="panel-score" aria-labelledby="score-heading">
+    <h2 id="score-heading" class="visually-hidden">점수판</h2>
+    <div class="board" id="board" aria-live="polite">
+      <p class="banner" id="banner"></p>
+      <div class="scoregrid">
+        <div class="team-col" id="col-a">
+          <p class="team-label">팀 A · Team A</p>
+          <p class="players" id="players-a"></p>
+          <p class="serve" id="serve-a"></p>
+          <p class="meta"><span id="sets-a">0</span> <span class="unit">세트</span></p>
+          <p class="meta games"><span id="games-a">0</span> <span class="unit">게임</span></p>
+          <p class="points" id="points-a">0</p>
+        </div>
+        <div class="team-col" id="col-b">
+          <p class="team-label">팀 B · Team B</p>
+          <p class="players" id="players-b"></p>
+          <p class="serve" id="serve-b"></p>
+          <p class="meta"><span id="sets-b">0</span> <span class="unit">세트</span></p>
+          <p class="meta games"><span id="games-b">0</span> <span class="unit">게임</span></p>
+          <p class="points" id="points-b">0</p>
+        </div>
+      </div>
+      <p class="set-lines" id="set-lines"></p>
+    </div>
+
+    <div class="actions">
+      <div class="point-row">
+        <button type="button" class="point point-a" id="point-a">
+          <span class="point-kicker">팀 A 득점</span>
+          <span class="point-names" id="point-names-a"></span>
+        </button>
+        <button type="button" class="point point-b" id="point-b">
+          <span class="point-kicker">팀 B 득점</span>
+          <span class="point-names" id="point-names-b"></span>
+        </button>
+      </div>
+      <div class="row-two">
+        <button type="button" class="ghost" id="undo">되돌리기 · Undo</button>
+        <button type="button" class="ghost" id="reset">새 경기 · New match</button>
+      </div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="keyhint" lang="en">Keyboard: A / B score, U undo. Ignored while typing.</p>
+
+    <details class="setup" id="setup" open>
+      <summary>선수와 규칙 · Players and rules</summary>
+      <div class="name-grid">
+        <label>A 선수 1<input id="name-a1" maxlength="16" autocomplete="off" spellcheck="false" placeholder="이름"></label>
+        <label>A 선수 2<input id="name-a2" maxlength="16" autocomplete="off" spellcheck="false" placeholder="이름"></label>
+        <label>B 선수 1<input id="name-b1" maxlength="16" autocomplete="off" spellcheck="false" placeholder="이름"></label>
+        <label>B 선수 2<input id="name-b2" maxlength="16" autocomplete="off" spellcheck="false" placeholder="이름"></label>
+      </div>
+      <div class="row-two tight">
+        <button type="button" class="tiny" id="swap-a">A 1·2 바꾸기</button>
+        <button type="button" class="tiny" id="swap-b">B 1·2 바꾸기</button>
+      </div>
+      <div class="rule-row">
+        <label>첫 서브 · First server
+          <select id="first-server"></select>
+        </label>
+        <label>세트 · Sets
+          <select id="best-of">
+            <option value="3">3세트, 2선승</option>
+            <option value="1">1세트</option>
+          </select>
+        </label>
+      </div>
+      <label class="check">
+        <input type="checkbox" id="no-ad">
+        <span>노애드 No-ad <small>듀스에서 다음 점이 게임. 타이브레이크에는 적용되지 않습니다.</small></span>
+      </label>
+      <p class="hint">서브 순서는 첫 서버 → 상대 팀 선수 1 → 첫 서버의 파트너 → 상대 팀 선수 2 입니다. 점이 시작된 뒤에는 이름만 고칠 수 있습니다.</p>
+    </details>
+  </section>
+
+  <section id="panel-rotation" aria-labelledby="rotation-heading" hidden>
+    <h2 id="rotation-heading">파트너 로테이션</h2>
+    <p class="explain">4–8명을 적으면 라운드 일정을 만듭니다. 5·6·7명은 코트 1개라 쉬는 사람이 있고, 휴식 횟수를 같게 맞춥니다. 8명은 코트 2개입니다. 파트너·상대 횟수가 최대한 벌어지지 않게 배치합니다. 이름 순서가 바뀌면 조합도 바뀝니다.</p>
+    <div id="name-rows" class="name-rows"></div>
+    <div class="row-two">
+      <button type="button" class="tiny" id="add-name">이름 추가 · Add</button>
+      <button type="button" class="tiny" id="sample-names">예시 6명 · Sample</button>
+    </div>
+    <button type="button" class="make" id="make-schedule">일정 만들기 · Build schedule</button>
+    <p class="error" id="rotation-error" role="alert"></p>
+    <p class="hint" id="stale" hidden>이름이 바뀌었습니다. 일정을 다시 만드세요.</p>
+    <div id="schedule-out"></div>
+  </section>
+
+  <footer class="foot">
+    <p>한 코트 복식 점수입니다. 세트는 6게임, 2게임 차. 6–6이면 7점 타이브레이크(2점 차)입니다. 엔드 체인지는 안내만 합니다. 저장은 이 브라우저의 localStorage뿐입니다.</p>
+  </footer>
+  <script src="score.js"></script>
+  <script src="rotation.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

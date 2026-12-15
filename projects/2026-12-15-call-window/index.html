@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>통화 겹치는 시간 · Call window</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-15</p>
+    <h1>통화 겹치는 시간</h1>
+    <p class="note">집과 여행지의 표준시만 비교합니다. 서머타임은 넣지 않아서, 여름에는 실제 시계와 한 시간 다를 수 있습니다. <span lang="en">Standard time only. Daylight saving is not applied.</span></p>
+    <div class="picks">
+      <label>집 · Home<select id="home"></select></label>
+      <label>그곳 · Away<select id="away"></select></label>
+    </div>
+    <div class="clocks">
+      <p><span id="home-name"></span><strong id="home-clock"></strong></p>
+      <p><span id="away-name"></span><strong id="away-clock"></strong></p>
+    </div>
+    <div class="hours">
+      <label>이 시각부터 · From<input id="start-hour" type="number" min="0" max="23" value="8"></label>
+      <label>이 시각 전까지 · Until<input id="end-hour" type="number" min="1" max="24" value="21"></label>
+    </div>
+    <p class="error" id="error"></p>
+    <div class="bar" id="bar" aria-hidden="true"></div>
+    <h2>겹치는 구간</h2>
+    <ul id="ranges"></ul>
+    <p class="hint">시간은 집 기준입니다. 막대는 집의 시각이고, 노란 칸이 둘 다 설정한 시간 안에 있는 시(hour)입니다.</p>
+  </main>
+  <script src="clock.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

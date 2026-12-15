@@ -1,0 +1,17 @@
+{
+  "baby_label": "sample baby (fictional)",
+  "meals": [
+    {"date": "2026-11-01", "food": "rice porridge", "reaction": "ok"},
+    {"date": "2026-11-02", "food": "banana", "reaction": "ok"},
+    {"date": "2026-11-03", "food": "egg", "reaction": "refused"},
+    {"date": "2026-11-05", "food": "egg", "reaction": "ok"},
+    {"date": "2026-11-06", "food": "yogurt", "reaction": "ok"},
+    {"date": "2026-11-08", "food": "peanut butter", "reaction": "rash"},
+    {"date": "2026-11-09", "food": "sweet potato", "reaction": "ok"},
+    {"date": "2026-11-10", "food": "tofu", "reaction": "ok"},
+    {"date": "2026-11-12", "food": "broccoli", "reaction": "gag"},
+    {"date": "2026-11-14", "food": "salmon", "reaction": "ok"},
+    {"date": "2026-11-15", "food": "apple", "reaction": "ok"},
+    {"date": "2026-11-16", "food": "wheat bread", "reaction": "ok"}
+  ]
+}

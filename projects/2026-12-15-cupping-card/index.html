@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>커핑 카드 · Cupping card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-15</p>
+    <h1>커핑 카드</h1>
+    <p class="note">마신 커피의 맛 메모입니다. 원두 양, 물 양, 붓는 시간을 계산하지 않습니다. 점수는 0–10의 개인 척도이고 SCA 공식 점수가 아닙니다. <span lang="en">A tasting note, not a brew calculator.</span></p>
+    <div class="layout">
+      <form id="form">
+        <label>커피 이름 · Name<input id="coffee" maxlength="40" required></label>
+        <label>로스터 · Roaster<input id="roaster" maxlength="40"></label>
+        <label>산지 · Origin<input id="origin" maxlength="40"></label>
+        <div id="sliders"></div>
+        <p class="avg">평균 · Average <strong id="avg">0</strong></p>
+        <div id="tags" class="tags"></div>
+        <label>한 줄 메모 · Note<textarea id="note" maxlength="200" rows="3"></textarea></label>
+        <button type="submit">카드 저장 · Save card</button>
+      </form>
+      <div class="chart-wrap">
+        <svg id="chart" viewBox="0 0 320 320" role="img" aria-label="맛 점수 육각형"></svg>
+      </div>
+    </div>
+    <div class="row">
+      <button type="button" class="ghost" id="export">JSON으로 보내기 · Export</button>
+    </div>
+    <h2>저장한 카드</h2>
+    <ul id="saved"></ul>
+  </main>
+  <script src="card.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

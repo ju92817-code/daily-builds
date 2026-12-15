@@ -1,0 +1,54 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f4efe6;
+  color: #2a2118;
+  font-family: "Iowan Old Style", Palatino, "Palatino Linotype", "Apple SD Gothic Neo", "Malgun Gothic", serif;
+}
+main { width: min(920px, calc(100% - 1.4rem)); margin: 1.2rem auto 2rem; }
+.eyebrow { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; color: #7a4b2a; font-family: "Segoe UI", sans-serif; }
+h1 { font-size: 2.2rem; margin: 0.2rem 0; }
+.note { color: #5e5146; }
+.layout { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 1rem; align-items: start; }
+form, .chart-wrap, li {
+  background: #fffdf8;
+  border: 1px solid #e2d5c3;
+  border-radius: 1rem;
+  padding: 0.9rem;
+}
+label { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 0.55rem; font-size: 0.95rem; }
+input, textarea, button { font: inherit; }
+input, textarea {
+  border: 1px solid #d9cbb8;
+  border-radius: 0.6rem;
+  padding: 0.45rem 0.55rem;
+  background: #fff;
+  color: #2a2118;
+}
+.slider-row { display: grid; grid-template-columns: 7.5rem 1fr 2rem; gap: 0.4rem; align-items: center; margin: 0.25rem 0; }
+input[type="range"] { width: 100%; }
+.avg { font-size: 1.15rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.6rem; }
+.tags button, .ghost, li button {
+  border-radius: 999px;
+  border: 1px solid #c9b59a;
+  background: transparent;
+  min-height: 2.4rem;
+  padding: 0.2rem 0.7rem;
+}
+.tags button[aria-pressed="true"] { background: #2a2118; color: #fffdf8; }
+form button[type="submit"] {
+  width: 100%;
+  min-height: 3rem;
+  border: 0;
+  border-radius: 0.8rem;
+  background: #7a4b2a;
+  color: #fffdf8;
+  font-weight: 700;
+}
+.row { margin: 0.8rem 0; }
+ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+li { display: flex; justify-content: space-between; gap: 0.6rem; align-items: center; }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #7a4b2a; outline-offset: 2px; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } }
