@@ -1,0 +1,17 @@
+note: 15g, ran fast and sour
+flags: acidity-high, flow-fast
+dose_g: 15
+en: acidity word: high, flow word: fast, 15 g.
+ko: 산미 단어: 높음, 흐름 단어: 빠름, 원두 15 g.
+
+note: 너무 쓴맛이고 막힘 18 g
+flags: bitter-high, flow-slow
+dose_g: 18
+en: bitter word, flow word: slow, 18 g.
+ko: 쓴맛 단어, 흐름 단어: 느림, 원두 18 g.
+
+note: nice afternoon cup
+flags: none
+dose_g: none
+en: No taste or flow word matched.
+ko: 맛·흐름 단어가 없습니다.

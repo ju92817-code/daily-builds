@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>그림책 네 줄 · Picture lines</title>
+  <style>
+    body { margin: 0; background: #f3efe8; color: #241c16; font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif; }
+    main { width: min(760px, calc(100% - 1.4rem)); margin: 1.2rem auto 2rem; }
+    a { color: #6d4428; }
+    .book { display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 1px solid #e4d5c4; }
+    .book section { min-height: 7rem; padding: 1rem; }
+    .book section:nth-child(odd) { background: #fffdf8; }
+    .book section:nth-child(even) { background: #f7f1e8; }
+    .num { margin: 0; color: #8a5a3a; font-size: 0.8rem; letter-spacing: 0.06em; }
+    h2 { margin: 1.3rem 0 0.4rem; font-size: 1rem; }
+    .ko { display: grid; gap: 0.4rem; }
+    .ko p { margin: 0; background: #fff; padding: 0.55rem 0.7rem; }
+    @media (max-width: 640px) { .book { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p>daily-builds · 2026-12-16</p>
+    <h1>그림책 네 줄</h1>
+    <p>단어 네 개로 만든 고정 틀입니다. 이 페이지는 API를 호출하지 않습니다. 실행은 <code>python3 picture_lines.py cup rain shoe bus</code> 입니다.</p>
+    <div class="book">
+      <section><p class="num">PAGE 1</p><p>cup is on the page.</p></section>
+      <section><p class="num">PAGE 2</p><p>cup meets rain.</p></section>
+      <section><p class="num">PAGE 3</p><p>Look, shoe.</p></section>
+      <section><p class="num">PAGE 4</p><p>Bye, bus.</p></section>
+    </div>
+    <h2>ball 공</h2>
+    <div class="ko">
+      <p>1쪽. ball.</p>
+      <p>2쪽. ball, 공.</p>
+      <p>3쪽. 공 봐.</p>
+      <p>4쪽. 잘가, 공.</p>
+    </div>
+    <p><a href="example_output.txt">example_output.txt</a> · <a href="../../index.html">목록</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+Jeju weekend
+2026-05-01 full,no-rest
+  busy ████████████ 360m
+  rest 0m
+  gap 13:00-15:00 120m
+  longest gap 120m
+2026-05-02
+  busy ██████ 180m
+  rest ███ 90m
+  gap 11:00-11:30 30m
+  gap 12:30-13:00 30m
+  gap 14:30-16:00 90m
+  longest gap 90m
+2026-05-03
+  busy ████████ 240m
+  rest ████ 120m
+  gap none
+  longest gap 0m

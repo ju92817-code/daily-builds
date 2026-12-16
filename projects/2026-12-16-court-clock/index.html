@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>코트 시간 · Court clock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-16</p>
+    <h1>코트 시간</h1>
+    <p class="lede">예약 길이 안에서 워밍업이 끝나는 시각과 마지막 경기 알림 시각을 표시합니다. 점수는 세지 않습니다. <span lang="en">A booking clock, not a scoreboard.</span></p>
+    <form id="form">
+      <label>시작
+        <input id="start" type="time" value="19:00" required>
+      </label>
+      <label>예약 분
+        <input id="booking" type="number" min="30" max="180" step="1" value="90" inputmode="numeric">
+      </label>
+      <label>워밍업 분
+        <input id="warmup" type="number" min="0" max="40" step="1" value="10" inputmode="numeric">
+      </label>
+      <label>끝 알림 분
+        <input id="warn" type="number" min="5" max="30" step="1" value="10" inputmode="numeric">
+      </label>
+      <label class="live">
+        <input id="live" type="checkbox" checked>
+        지금 시각과 비교
+      </label>
+    </form>
+    <p id="error" role="alert"></p>
+    <section id="result" aria-live="polite"></section>
+    <p class="back"><a href="../../index.html">목록</a></p>
+  </main>
+  <script src="booking.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

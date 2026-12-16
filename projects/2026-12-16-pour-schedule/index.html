@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>붓기 시간표 · Pour schedule</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-16</p>
+    <h1>붓기 시간표</h1>
+    <p class="lede">원두 그램과 비율로 물을 나눕니다. 블룸은 원두의 2배입니다. <span lang="en">Bloom is twice the dose. Times are an even split, not a recipe.</span></p>
+    <form id="form">
+      <label>원두 g
+        <input id="dose" type="number" min="8" max="40" step="1" value="15" inputmode="numeric">
+      </label>
+      <label>물 비율 1:
+        <input id="ratio" type="number" min="12" max="18" step="1" value="16" inputmode="numeric">
+      </label>
+      <label>블룸 초
+        <input id="bloom" type="number" min="20" max="60" step="1" value="40" inputmode="numeric">
+      </label>
+      <label>이후 붓기
+        <input id="pours" type="number" min="1" max="4" step="1" value="2" inputmode="numeric">
+      </label>
+    </form>
+    <p id="error" role="alert"></p>
+    <section id="result" aria-live="polite"></section>
+    <p class="back"><a href="../../index.html">목록</a></p>
+  </main>
+  <script src="pours.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "trip": "Jeju weekend",
+  "days": [
+    {
+      "date": "2026-05-01",
+      "blocks": [
+        {"start": "08:30", "end": "09:30", "kind": "move", "title": "airport bus"},
+        {"start": "09:30", "end": "11:30", "kind": "see", "title": "beach"},
+        {"start": "11:30", "end": "12:30", "kind": "eat", "title": "lunch"},
+        {"start": "12:30", "end": "13:00", "kind": "move", "title": "walk to a cafe"},
+        {"start": "15:00", "end": "16:30", "kind": "see", "title": "market"}
+      ]
+    },
+    {
+      "date": "2026-05-02",
+      "blocks": [
+        {"start": "10:00", "end": "11:00", "kind": "see", "title": "folk village"},
+        {"start": "11:30", "end": "12:30", "kind": "eat", "title": "kimbap"},
+        {"start": "13:00", "end": "14:30", "kind": "rest", "title": "hotel"},
+        {"start": "16:00", "end": "17:00", "kind": "see", "title": "short walk"}
+      ]
+    },
+    {
+      "date": "2026-05-03",
+      "blocks": [
+        {"start": "09:00", "end": "12:00", "kind": "move", "title": "drive east"},
+        {"start": "12:00", "end": "13:00", "kind": "eat", "title": "lunch"},
+        {"start": "13:00", "end": "15:00", "kind": "rest", "title": "hotel"}
+      ]
+    }
+  ]
+}

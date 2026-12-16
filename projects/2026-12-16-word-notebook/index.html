@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>단어 수첩 · Word notebook</title>
+  <style>
+    body { margin: 0; background: #f7f3ea; color: #2a241c; font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif; }
+    main { width: min(720px, calc(100% - 1.4rem)); margin: 1.2rem auto 2rem; }
+    a { color: #6b3f1f; }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+    article { background: #fff; border: 1px solid #e4d8c4; padding: 0.7rem; }
+    h2 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+    p { margin: 0.2rem 0; }
+    @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p>daily-builds · 2026-12-16</p>
+    <h1>단어 수첩</h1>
+    <p>가짜 기록 12줄을 2026-12-16 기준으로 센 결과입니다. 언어 평가가 아닙니다. 브라우저에서 다시 계산하지 않습니다. 실행은 <code>python3 notebook.py sample_words.json --today 2026-12-16</code> 입니다.</p>
+    <p>최근 7일(2026-12-10–16)에 처음 나온 단어: ball, milk, shoe, up. 다시 들은 단어: mama. 그 주에 없음: cat. 한 번도 clear가 아님: milk.</p>
+    <div class="cards">
+      <article><h2>ball</h2><p>2026-12-10 park</p><p>4번, clear 4</p></article>
+      <article><h2>cat</h2><p>2026-12-08 home</p><p>1번, clear 1</p></article>
+      <article><h2>mama</h2><p>2026-12-09 home</p><p>2번, clear 2</p></article>
+      <article><h2>milk</h2><p>2026-12-12 kitchen</p><p>2번, clear 0</p></article>
+      <article><h2>shoe</h2><p>2026-12-16 door</p><p>1번, clear 1</p></article>
+      <article><h2>up</h2><p>2026-12-13 room</p><p>2번, clear 1</p></article>
+    </div>
+    <p><a href="example_output.txt">example_output.txt</a> · <a href="../../index.html">목록</a></p>
+  </main>
+</body>
+</html>

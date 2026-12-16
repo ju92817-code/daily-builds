@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>저녁 순서 · Bedtime steps</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-16</p>
+    <h1>저녁 순서</h1>
+    <p class="lede">적은 분을 더하는 체크리스트입니다. 수면 지침이 아니고, 실제 시간도 재지 않습니다. <span lang="en">A minute checklist, not a sleep plan and not a clock.</span></p>
+    <p id="summary"></p>
+    <p id="error" role="alert"></p>
+    <ol id="list"></ol>
+    <form id="add-form">
+      <input id="new-label" type="text" maxlength="24" placeholder="순서 이름" autocomplete="off" aria-label="새 순서 이름">
+      <input id="new-minutes" type="number" min="1" max="20" step="1" value="5" inputmode="numeric" aria-label="분">
+      <button type="submit" id="add">더하기</button>
+    </form>
+    <p class="back"><a href="../../index.html">목록</a></p>
+  </main>
+  <script src="steps.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

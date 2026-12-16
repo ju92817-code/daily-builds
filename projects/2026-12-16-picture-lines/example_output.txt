@@ -1,0 +1,11 @@
+cup rain shoe bus
+Page 1. cup is on the page.
+Page 2. cup meets rain.
+Page 3. Look, shoe.
+Page 4. Bye, bus.
+
+ball 공
+1쪽. ball.
+2쪽. ball, 공.
+3쪽. 공 봐.
+4쪽. 잘가, 공.
