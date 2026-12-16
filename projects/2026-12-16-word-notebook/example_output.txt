@@ -1,0 +1,22 @@
+today: 2026-12-16
+window: 2026-12-10 .. 2026-12-16
+words: 6
+entries: 12
+first heard
+- ball: 2026-12-10 park, 4 times, clear 4
+- cat: 2026-12-08 home, 1 time, clear 1
+- mama: 2026-12-09 home, 2 times, clear 2
+- milk: 2026-12-12 kitchen, 2 times, clear 0
+- shoe: 2026-12-16 door, 1 time, clear 1
+- up: 2026-12-13 room, 2 times, clear 1
+new in window
+- ball
+- milk
+- shoe
+- up
+heard again
+- mama
+not in window
+- cat
+never marked clear
+- milk

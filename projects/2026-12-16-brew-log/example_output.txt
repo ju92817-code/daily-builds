@@ -1,0 +1,9 @@
+rows: 10
+by bean
+- Cerrado: n=3 avg_score=4.0 avg_ratio=16.33
+- Gedeb: n=4 avg_score=3.5 avg_ratio=16.25
+- Kirinyaga: n=3 avg_score=3.0 avg_ratio=15.33
+outside 120–210s
+- 2026-12-02 Gedeb 110s short
+- 2026-12-07 Kirinyaga 250s long
+best: 2026-12-03 Cerrado score 5 (16g / 256g)

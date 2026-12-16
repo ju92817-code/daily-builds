@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>같이 낸 돈 · Fair split</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">daily-builds · 2026-12-16</p>
+    <h1>같이 낸 돈</h1>
+    <p class="lede">여행에서 누가 얼마를 냈는지 적으면, 누가 누구에게 보낼지 정수 원으로 계산합니다. <span lang="en">Whole won only. A leftover won goes to the earliest id.</span></p>
+    <section class="slip">
+      <div class="slip-head">RECEIPT</div>
+      <div id="people"></div>
+      <p class="tools"><button type="button" id="add-person">사람 더하기</button></p>
+      <div id="items"></div>
+      <p class="tools"><button type="button" id="add-item">항목 더하기</button></p>
+      <p id="error" role="alert"></p>
+      <div id="result" aria-live="polite"></div>
+    </section>
+    <p class="back"><a href="../../index.html">목록</a></p>
+  </main>
+  <script src="split.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

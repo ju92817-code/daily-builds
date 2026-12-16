@@ -6,6 +6,21 @@ Small practice projects, added in daily batches: browser tools, Python standard-
 
 목록 · Index: https://ju92817-code.github.io/daily-builds/
 
+## 2026-12-16
+
+| 폴더 | 한 줄 | 데모 |
+| --- | --- | --- |
+| [2026-12-16-pour-schedule](projects/2026-12-16-pour-schedule/) | 원두 그램과 비율로 블룸과 다음 붓기의 그램, 대략의 시각을 나눕니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-pour-schedule/) |
+| [2026-12-16-serve-tally](projects/2026-12-16-serve-tally/) | 두 사람의 1·2차 서브만 셉니다. 게임 점수는 없습니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-serve-tally/) |
+| [2026-12-16-bedtime-steps](projects/2026-12-16-bedtime-steps/) | 저녁 순서를 체크하고 적어 둔 분을 더합니다. 수면 지침이 아닙니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-bedtime-steps/) |
+| [2026-12-16-fair-split](projects/2026-12-16-fair-split/) | 같이 낸 돈을 정수 원으로 나누고 누가 누구에게 보낼지 계산합니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-fair-split/) |
+| [2026-12-16-court-clock](projects/2026-12-16-court-clock/) | 코트 예약 안의 워밍업과 마지막 알림 시각. 점수는 세지 않습니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-court-clock/) |
+| [2026-12-16-brew-log](projects/2026-12-16-brew-log/) | 가짜 핸드드립 CSV의 원두별 평균과 120–210초 밖 줄을 표시합니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-brew-log/) |
+| [2026-12-16-word-notebook](projects/2026-12-16-word-notebook/) | 가짜 단어 기록을 첫날, 최근 7일, clear 횟수로 나눕니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-word-notebook/) |
+| [2026-12-16-day-density](projects/2026-12-16-day-density/) | 가짜 일정에서 바쁜 분, 빈 간격, 쉬는 블록을 표시합니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-day-density/) |
+| [2026-12-16-brew-note](projects/2026-12-16-brew-note/) | 짧은 추출 메모에서 맛·흐름 단어를 고릅니다. 기본은 규칙입니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-brew-note/) |
+| [2026-12-16-picture-lines](projects/2026-12-16-picture-lines/) | 단어 1–4개로 네 줄을 만듭니다. 기본은 고정 틀입니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-16-picture-lines/) |
+
 ## 2026-12-15
 
 | 폴더 | 한 줄 | 데모 |
@@ -21,4 +36,4 @@ Small practice projects, added in daily batches: browser tools, Python standard-
 | [2026-12-15-phrase-helper](projects/2026-12-15-phrase-helper/) | 여행 상황별 짧은 문장. 기본은 목업이고, 키를 넣으면 API를 부를 수 있습니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-15-phrase-helper/) |
 | [2026-12-15-read-aloud](projects/2026-12-15-read-aloud/) | 한 단어를 반복하는 짧은 여덟 줄. 기본은 목업입니다. | [demo](https://ju92817-code.github.io/daily-builds/projects/2026-12-15-read-aloud/) |
 
-스크립트 세 개와 AI 예제 둘의 데모 페이지는 예시 출력입니다. 실행은 각 README의 Python 명령을 따릅니다.
+스크립트와 AI 예제의 데모 페이지는 예시 출력입니다. 실행은 각 README의 Python 명령을 따릅니다.

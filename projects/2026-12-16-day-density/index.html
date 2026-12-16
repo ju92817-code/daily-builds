@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>하루 밀도 · Day density</title>
+  <style>
+    body { margin: 0; background: #efe7dc; color: #2c241c; font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif; }
+    main { width: min(860px, calc(100% - 1.4rem)); margin: 1.2rem auto 2rem; }
+    a { color: #7c4a1e; }
+    .days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; }
+    article { background: #fffaf4; padding: 0.75rem; border-top: 4px solid #c46a3a; }
+    h2 { margin: 0 0 0.4rem; font-size: 1rem; }
+    .meter { height: 0.7rem; background: #f0e2d4; margin: 0.2rem 0 0.55rem; }
+    .meter span { display: block; height: 100%; }
+    .busy { background: #c46a3a; }
+    .rest { background: #7d9a78; }
+    @media (max-width: 720px) { .days { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p>daily-builds · 2026-12-16</p>
+    <h1>하루 밀도</h1>
+    <p>가짜 제주 주말 일정의 요약입니다. 쉬는 블록이 아닌 분이 300 이상이면 full입니다. 이 기준은 스크립트 것입니다. 브라우저는 다시 계산하지 않습니다. 실행은 <code>python3 density.py sample_days.json</code> 입니다.</p>
+    <div class="days">
+      <article>
+        <h2>05-01 full, no-rest</h2>
+        <p>바쁨 360분</p>
+        <div class="meter"><span class="busy" style="width:100%"></span></div>
+        <p>쉼 0분</p>
+        <div class="meter"></div>
+        <p>빈 간격 13:00–15:00, 120분</p>
+      </article>
+      <article>
+        <h2>05-02</h2>
+        <p>바쁨 180분</p>
+        <div class="meter"><span class="busy" style="width:50%"></span></div>
+        <p>쉼 90분</p>
+        <div class="meter"><span class="rest" style="width:25%"></span></div>
+        <p>가장 긴 빈 간격 90분</p>
+      </article>
+      <article>
+        <h2>05-03</h2>
+        <p>바쁨 240분</p>
+        <div class="meter"><span class="busy" style="width:66.7%"></span></div>
+        <p>쉼 120분</p>
+        <div class="meter"><span class="rest" style="width:33.3%"></span></div>
+        <p>빈 간격 없음. 블록이 서로 붙어 있습니다.</p>
+      </article>
+    </div>
+    <p>막대 길이는 360분 기준입니다.</p>
+    <p><a href="example_output.txt">example_output.txt</a> · <a href="../../index.html">목록</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>추출 기록 · Brew log</title>
+  <style>
+    body { margin: 0; background: #10221b; color: #e7f6ee; font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif; }
+    main { width: min(720px, calc(100% - 1.4rem)); margin: 1.2rem auto 2rem; }
+    a { color: #b6f3c8; }
+    table { width: 100%; border-collapse: collapse; background: #17352a; }
+    th, td { text-align: left; padding: 0.45rem 0.55rem; border-bottom: 1px solid #2d5b48; }
+    .num { font-variant-numeric: tabular-nums; text-align: right; }
+    .mark { color: #f6c177; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>daily-builds · 2026-12-16</p>
+    <h1>추출 기록</h1>
+    <p>이 페이지는 가짜 CSV 10줄을 파이썬으로 요약한 결과입니다. 브라우저가 파일을 다시 계산하지는 않습니다. 폴더에서 <code>python3 brewlog.py sample_brews.csv</code> 를 실행합니다. 120–210초 밖이라는 표시는 이 스크립트의 기준입니다.</p>
+    <table>
+      <thead>
+        <tr><th>원두</th><th class="num">잔</th><th class="num">평균 점수</th><th class="num">평균 비율</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Cerrado</td><td class="num">3</td><td class="num">4.0</td><td class="num">16.33</td></tr>
+        <tr><td>Gedeb</td><td class="num">4</td><td class="num">3.5</td><td class="num">16.25</td></tr>
+        <tr><td>Kirinyaga</td><td class="num">3</td><td class="num">3.0</td><td class="num">15.33</td></tr>
+      </tbody>
+    </table>
+    <p class="mark">120–210초 밖: 2026-12-02 Gedeb 110초 short, 2026-12-07 Kirinyaga 250초 long.</p>
+    <p>같은 최고점 5는 더 이른 2026-12-03 Cerrado (16g / 256g)를 고릅니다.</p>
+    <p><a href="example_output.txt">example_output.txt</a> · <a href="../../index.html">목록</a></p>
+  </main>
+</body>
+</html>
